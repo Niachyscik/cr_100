@@ -52,7 +52,11 @@
 #define  USB_SIZ_STRING_SERIAL       0x1A
 
 /* USER CODE BEGIN EXPORTED_CONSTANTS */
-
+#define DEVICE_SIZ_STRING_PRODUCT               14  //
+#define MANUFACTURER_SIZ_STRING_PRODUCT         14  //
+#define SIZ_STRING_SERIAL                       12  //
+#define SIZ_STRING_CONFIG                       30  //
+#define COMPOSITE_SIZ_STRING_LANGID             4
 /* USER CODE END EXPORTED_CONSTANTS */
 
 /**

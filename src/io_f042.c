@@ -117,6 +117,7 @@ static void io_config_line(io_gpio_line_t io)
     io.gpio_x->ODR &= ~(1 << io.gpio_pin);
     io.gpio_x->ODR |= (io.def_state << io.gpio_pin);
 }
+
 //---------------------------------------------------------------------------------
 void io_init()
 {
@@ -128,6 +129,7 @@ void io_init()
     }
     adc_with_dma_init();
 }
+
 //---------------------------------------------------------------------------------
 void adc_with_dma_init()
 {
@@ -180,7 +182,7 @@ void adc_with_dma_init()
     //LL_ADC_REG_StartConversion(ADC1);
 }
 
-
+//---------------------------------------------------------------------------------
 uint16_t io_get_adc_val()
 {
     int i, addr = 0;
@@ -213,6 +215,7 @@ uint16_t io_get_adc_val()
 #undef PIX_SWAP
 }
 
+//---------------------------------------------------------------------------------
 void IWDG_init_500ms(void)
 {
 
@@ -230,47 +233,29 @@ void IWDG_init_500ms(void)
   LL_IWDG_ReloadCounter(IWDG);
 }
 
+//---------------------------------------------------------------------------------
 io_result_t io_flash_protect(void)
 {
     FLASH_OBProgramInitTypeDef ob_init;
-
-    // 1. Получаем текущую конфигурацию Option Bytes
     HAL_FLASHEx_OBGetConfig(&ob_init);
-
-    // 2. Если уровень защиты равен Level 0 (заводской без защиты)
     if (ob_init.RDPLevel == OB_RDP_LEVEL_0)
     {
-        // Разблокируем FLASH и интерфейс Option Bytes
         HAL_FLASH_Unlock();
         HAL_FLASH_OB_Unlock();
 
-        // Настраиваем структуру на изменение уровня защиты RDP на Level 1
         ob_init.OptionType = OPTIONBYTE_RDP;
         ob_init.RDPLevel = OB_RDP_LEVEL_1;
-
-        // Записываем новые Option Bytes
         if (HAL_FLASHEx_OBProgram(&ob_init) != HAL_OK)
         {
-           // LOG_ALARM("io_flash_protect error");
-
-            // В случае ошибки закрываем доступ к FLASH и выходим
             HAL_FLASH_OB_Lock();
             HAL_FLASH_Lock();
-            return IO_ERROR; // Или другой статус ошибки из вашего enum
+            return IO_ERROR;
         }
-
-        // Блокируем доступ обратно
         HAL_FLASH_OB_Lock();
         HAL_FLASH_Lock();
-
-        // Перезагружаем Option Bytes (это вызовет немедленный системный Reset)
         HAL_FLASH_OB_Launch();
-
-        // Эта строчка выполнится только в редком случае, если Launch дал сбой
         return IO_FLASH_LOCK_NOW;
     }
-
-    // Если защита уже была включена ранее (уровень 1 или 2)
     return IO_OK;
 }
 

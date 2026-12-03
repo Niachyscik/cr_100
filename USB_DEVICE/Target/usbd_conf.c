@@ -75,6 +75,9 @@ void HAL_PCD_MspInit(PCD_HandleTypeDef* pcdHandle)
     /* Peripheral interrupt init */
     HAL_NVIC_SetPriority(USB_IRQn, 0, 0);
     HAL_NVIC_EnableIRQ(USB_IRQn);
+//      NVIC_SetPriority(USB_IRQn,14);			                        // Очень важный момент!!! Надо правильно выставить приоритеты. Они должны быть в диапазоне между
+//                                                                      // configKERNEL_INTERRUPT_PRIORITY  и configMAX_SYSCALL_INTERRUPT_PRIORITY
+//  NVIC_EnableIRQ(USB_IRQn);
   /* USER CODE BEGIN USB_MspInit 1 */
 
   /* USER CODE END USB_MspInit 1 */
@@ -202,11 +205,11 @@ void HAL_PCD_SuspendCallback(PCD_HandleTypeDef *hpcd)
 
   led_set_temp_mode(LED_GREEN, LED_BLINK_MODE, 1, 75, 2000);
 
-  if (hpcd->Init.low_power_enable)
-  {
-    /* Set SLEEPDEEP bit and SleepOnExit of Cortex System Control Register. */
-    SCB->SCR |= (uint32_t)((uint32_t)(SCB_SCR_SLEEPDEEP_Msk | SCB_SCR_SLEEPONEXIT_Msk));
-  }
+//  if (hpcd->Init.low_power_enable)
+//  {
+//    /* Set SLEEPDEEP bit and SleepOnExit of Cortex System Control Register. */
+//    SCB->SCR |= (uint32_t)((uint32_t)(SCB_SCR_SLEEPDEEP_Msk | SCB_SCR_SLEEPONEXIT_Msk));
+//  }
   /* USER CODE END 2 */
 }
 
@@ -336,13 +339,24 @@ USBD_StatusTypeDef USBD_LL_Init(USBD_HandleTypeDef *pdev)
   HAL_PCD_RegisterIsoInIncpltCallback(&hpcd_USB_FS, PCD_ISOINIncompleteCallback);
 #endif /* USE_HAL_PCD_REGISTER_CALLBACKS */
   /* USER CODE BEGIN EndPoint_Configuration */
-  HAL_PCDEx_PMAConfig((PCD_HandleTypeDef*)pdev->pData , 0x00 , PCD_SNG_BUF, 0x18);
-  HAL_PCDEx_PMAConfig((PCD_HandleTypeDef*)pdev->pData , 0x80 , PCD_SNG_BUF, 0x58);
-  /* USER CODE END EndPoint_Configuration */
-  /* USER CODE BEGIN EndPoint_Configuration_CDC */
-  HAL_PCDEx_PMAConfig((PCD_HandleTypeDef*)pdev->pData , 0x81 , PCD_SNG_BUF, 0xC0);
-  HAL_PCDEx_PMAConfig((PCD_HandleTypeDef*)pdev->pData , 0x01 , PCD_SNG_BUF, 0x110);
-  HAL_PCDEx_PMAConfig((PCD_HandleTypeDef*)pdev->pData , 0x82 , PCD_SNG_BUF, 0x100);
+//  HAL_PCDEx_PMAConfig((PCD_HandleTypeDef*)pdev->pData , 0x00 , PCD_SNG_BUF, 0x18);
+//  HAL_PCDEx_PMAConfig((PCD_HandleTypeDef*)pdev->pData , 0x80 , PCD_SNG_BUF, 0x58);
+//  /* USER CODE END EndPoint_Configuration */
+//  /* USER CODE BEGIN EndPoint_Configuration_CDC */
+//  HAL_PCDEx_PMAConfig((PCD_HandleTypeDef*)pdev->pData , 0x81 , PCD_SNG_BUF, 0xC0);
+//  HAL_PCDEx_PMAConfig((PCD_HandleTypeDef*)pdev->pData , 0x01 , PCD_SNG_BUF, 0x110);
+//  HAL_PCDEx_PMAConfig((PCD_HandleTypeDef*)pdev->pData , 0x82 , PCD_SNG_BUF, 0x100);
+  HAL_PCDEx_PMAConfig((PCD_HandleTypeDef*)pdev->pData , 0x00,       PCD_SNG_BUF, 0x20);  // 0x20 -> 0x60
+  HAL_PCDEx_PMAConfig((PCD_HandleTypeDef*)pdev->pData , 0x80,       PCD_SNG_BUF, 0x60);  // 0x60 -> 0xA0
+  HAL_PCDEx_PMAConfig((PCD_HandleTypeDef*)pdev->pData , MSC_IN_EP,  PCD_SNG_BUF, 0xA0);  // 0xA0 -> 0xE0
+  HAL_PCDEx_PMAConfig((PCD_HandleTypeDef*)pdev->pData , MSC_OUT_EP, PCD_SNG_BUF, 0xE0);  // 0xE0 -> 0x120
+
+  /* ИСПРАВЛЕННЫЙ БЛОК: Каждая точка строго с шагом 0x40 от предыдущей */
+  HAL_PCDEx_PMAConfig((PCD_HandleTypeDef*)pdev->pData , CDC_CMD_EP, PCD_SNG_BUF, 0x120); // 0x120 -> 0x160
+  HAL_PCDEx_PMAConfig((PCD_HandleTypeDef*)pdev->pData , CDC_IN_EP,  PCD_SNG_BUF, 0x160); // 0x160 -> 0x1A0
+  HAL_PCDEx_PMAConfig((PCD_HandleTypeDef*)pdev->pData , CDC_OUT_EP, PCD_SNG_BUF, 0x1A0); // 0x1A0 -> 0x1E0
+
+
   /* USER CODE END EndPoint_Configuration_CDC */
   return USBD_OK;
 }

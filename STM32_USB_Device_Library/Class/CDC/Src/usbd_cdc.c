@@ -100,30 +100,30 @@ EndBSPDependencies */
   */
 
 
-static uint8_t  USBD_CDC_Init(USBD_HandleTypeDef *pdev,
+ uint8_t  USBD_CDC_Init(USBD_HandleTypeDef *pdev,
                               uint8_t cfgidx);
 
-static uint8_t  USBD_CDC_DeInit(USBD_HandleTypeDef *pdev,
+ uint8_t  USBD_CDC_DeInit(USBD_HandleTypeDef *pdev,
                                 uint8_t cfgidx);
 
-static uint8_t  USBD_CDC_Setup(USBD_HandleTypeDef *pdev,
+ uint8_t  USBD_CDC_Setup(USBD_HandleTypeDef *pdev,
                                USBD_SetupReqTypedef *req);
 
-static uint8_t  USBD_CDC_DataIn(USBD_HandleTypeDef *pdev,
+ uint8_t  USBD_CDC_DataIn(USBD_HandleTypeDef *pdev,
                                 uint8_t epnum);
 
-static uint8_t  USBD_CDC_DataOut(USBD_HandleTypeDef *pdev,
+ uint8_t  USBD_CDC_DataOut(USBD_HandleTypeDef *pdev,
                                  uint8_t epnum);
 
-static uint8_t  USBD_CDC_EP0_RxReady(USBD_HandleTypeDef *pdev);
+ uint8_t  USBD_CDC_EP0_RxReady(USBD_HandleTypeDef *pdev);
 
-static uint8_t  *USBD_CDC_GetFSCfgDesc(uint16_t *length);
+ uint8_t  *USBD_CDC_GetFSCfgDesc(uint16_t *length);
 
-static uint8_t  *USBD_CDC_GetHSCfgDesc(uint16_t *length);
+ static uint8_t  *USBD_CDC_GetHSCfgDesc(uint16_t *length);
 
-static uint8_t  *USBD_CDC_GetOtherSpeedCfgDesc(uint16_t *length);
+ uint8_t  *USBD_CDC_GetOtherSpeedCfgDesc(uint16_t *length);
 
-static uint8_t  *USBD_CDC_GetOtherSpeedCfgDesc(uint16_t *length);
+ uint8_t  *USBD_CDC_GetOtherSpeedCfgDesc(uint16_t *length);
 
 uint8_t  *USBD_CDC_GetDeviceQualifierDescriptor(uint16_t *length);
 
@@ -468,7 +468,10 @@ __ALIGN_BEGIN uint8_t USBD_CDC_OtherSpeedCfgDesc[USB_CDC_CONFIG_DESC_SIZ] __ALIG
   * @param  cfgidx: Configuration index
   * @retval status
   */
-static uint8_t  USBD_CDC_Init(USBD_HandleTypeDef *pdev, uint8_t cfgidx)
+
+//static uint32_t cdcInstance[(sizeof(USBD_CDC_HandleTypeDef)/4)+1];
+USBD_CDC_HandleTypeDef cdcInstance;
+uint8_t  USBD_CDC_Init(USBD_HandleTypeDef *pdev, uint8_t cfgidx)
 {
   uint8_t ret = 0U;
   USBD_CDC_HandleTypeDef   *hcdc;
@@ -506,7 +509,7 @@ static uint8_t  USBD_CDC_Init(USBD_HandleTypeDef *pdev, uint8_t cfgidx)
   USBD_LL_OpenEP(pdev, CDC_CMD_EP, USBD_EP_TYPE_INTR, CDC_CMD_PACKET_SIZE);
   pdev->ep_in[CDC_CMD_EP & 0xFU].is_used = 1U;
 
-  pdev->pClassData = USBD_malloc(sizeof(USBD_CDC_HandleTypeDef));
+  pdev->pClassData = &cdcInstance;//USBD_malloc(sizeof(USBD_CDC_HandleTypeDef));
 
   if (pdev->pClassData == NULL)
   {
@@ -546,7 +549,7 @@ static uint8_t  USBD_CDC_Init(USBD_HandleTypeDef *pdev, uint8_t cfgidx)
   * @param  cfgidx: Configuration index
   * @retval status
   */
-static uint8_t  USBD_CDC_DeInit(USBD_HandleTypeDef *pdev, uint8_t cfgidx)
+ uint8_t  USBD_CDC_DeInit(USBD_HandleTypeDef *pdev, uint8_t cfgidx)
 {
   uint8_t ret = 0U;
 
@@ -580,7 +583,7 @@ static uint8_t  USBD_CDC_DeInit(USBD_HandleTypeDef *pdev, uint8_t cfgidx)
   * @param  req: usb requests
   * @retval status
   */
-static uint8_t  USBD_CDC_Setup(USBD_HandleTypeDef *pdev,
+ uint8_t  USBD_CDC_Setup(USBD_HandleTypeDef *pdev,
                                USBD_SetupReqTypedef *req)
 {
   USBD_CDC_HandleTypeDef   *hcdc = (USBD_CDC_HandleTypeDef *) pdev->pClassData;
@@ -674,7 +677,7 @@ static uint8_t  USBD_CDC_Setup(USBD_HandleTypeDef *pdev,
   * @param  epnum: endpoint number
   * @retval status
   */
-static uint8_t  USBD_CDC_DataIn(USBD_HandleTypeDef *pdev, uint8_t epnum)
+ uint8_t  USBD_CDC_DataIn(USBD_HandleTypeDef *pdev, uint8_t epnum)
 {
   USBD_CDC_HandleTypeDef *hcdc = (USBD_CDC_HandleTypeDef *)pdev->pClassData;
   PCD_HandleTypeDef *hpcd = pdev->pData;
@@ -708,7 +711,7 @@ static uint8_t  USBD_CDC_DataIn(USBD_HandleTypeDef *pdev, uint8_t epnum)
   * @param  epnum: endpoint number
   * @retval status
   */
-static uint8_t  USBD_CDC_DataOut(USBD_HandleTypeDef *pdev, uint8_t epnum)
+ uint8_t  USBD_CDC_DataOut(USBD_HandleTypeDef *pdev, uint8_t epnum)
 {
   USBD_CDC_HandleTypeDef   *hcdc = (USBD_CDC_HandleTypeDef *) pdev->pClassData;
 
@@ -735,7 +738,7 @@ static uint8_t  USBD_CDC_DataOut(USBD_HandleTypeDef *pdev, uint8_t epnum)
   * @param  pdev: device instance
   * @retval status
   */
-static uint8_t  USBD_CDC_EP0_RxReady(USBD_HandleTypeDef *pdev)
+ uint8_t  USBD_CDC_EP0_RxReady(USBD_HandleTypeDef *pdev)
 {
   USBD_CDC_HandleTypeDef   *hcdc = (USBD_CDC_HandleTypeDef *) pdev->pClassData;
 
@@ -757,7 +760,7 @@ static uint8_t  USBD_CDC_EP0_RxReady(USBD_HandleTypeDef *pdev)
   * @param  length : pointer data length
   * @retval pointer to descriptor buffer
   */
-static uint8_t  *USBD_CDC_GetFSCfgDesc(uint16_t *length)
+ uint8_t  *USBD_CDC_GetFSCfgDesc(uint16_t *length)
 {
   *length = sizeof(USBD_CDC_CfgFSDesc);
   return USBD_CDC_CfgFSDesc;
@@ -783,7 +786,7 @@ static uint8_t  *USBD_CDC_GetHSCfgDesc(uint16_t *length)
   * @param  length : pointer data length
   * @retval pointer to descriptor buffer
   */
-static uint8_t  *USBD_CDC_GetOtherSpeedCfgDesc(uint16_t *length)
+ uint8_t  *USBD_CDC_GetOtherSpeedCfgDesc(uint16_t *length)
 {
   *length = sizeof(USBD_CDC_OtherSpeedCfgDesc);
   return USBD_CDC_OtherSpeedCfgDesc;

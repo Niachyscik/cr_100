@@ -253,10 +253,12 @@ typedef struct _USBD_HandleTypeDef
   uint32_t                dev_remote_wakeup;
 
   USBD_SetupReqTypedef    request;
-  USBD_DescriptorsTypeDef *pDesc;
-  USBD_ClassTypeDef       *pClass;
+  const USBD_DescriptorsTypeDef *pDesc;
+  const USBD_ClassTypeDef       *pClass;
   void                    *pClassData;
   void                    *pUserData;
+  void                    *pClassData_2;
+  void                    *pUserData_2;
   void                    *pData;
 } USBD_HandleTypeDef;
 

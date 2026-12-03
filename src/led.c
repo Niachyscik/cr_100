@@ -22,7 +22,6 @@ void led_set_permanent_mode(uint8_t number, uint8_t mode, uint8_t state, uint32_
 
     led_array[number].permanent_mode = mode;
     led_array[number].permanent_state = state;
-    //led_array[number].temp_mode = LED_MODE_OFF;
     if (mode == LED_BLINK_MODE)
     {
         if (led_array[number].temp_mode == LED_MODE_OFF)
@@ -61,6 +60,8 @@ void led_dispatcher(void)
             {
                 led_array[led].temp_mode = LED_MODE_OFF;
                 io_set_line(led_array[led].io_number, led_array[led].permanent_state);
+                if (led_array[led].permanent_mode == LED_BLINK_MODE)
+                    led_array[led].blink_timer = main_timer_set(led_array[led].permanent_interval_ms);
             }
             else if(led_array[led].temp_mode == LED_BLINK_MODE)
             {

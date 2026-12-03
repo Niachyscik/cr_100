@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
 <EmBitz_layout_file>
 	<ActiveTarget name="Debug" />
-	<File name="cmsis\cmsis_gcc.h" open="1" top="0" tabpos="27" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+	<File name="cmsis\cmsis_gcc.h" open="1" top="0" tabpos="6" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
 		<Cursor>
-			<Cursor1 position="13434" topLine="443" />
+			<Cursor1 position="13434" topLine="407" />
 		</Cursor>
 	</File>
 	<File name="HAL\Inc\stm32f0xx_hal.h" open="0" top="0" tabpos="7" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
@@ -11,9 +11,14 @@
 			<Cursor1 position="1120" topLine="0" />
 		</Cursor>
 	</File>
-	<File name="HAL\Inc\stm32f0xx_hal_conf.h" open="1" top="0" tabpos="31" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+	<File name="HAL\Inc\stm32f0xx_hal_conf.h" open="0" top="0" tabpos="31" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
 		<Cursor>
 			<Cursor1 position="0" topLine="27" />
+		</Cursor>
+	</File>
+	<File name="HAL\Inc\stm32f0xx_hal_i2s.h" open="1" top="0" tabpos="46" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="1191" topLine="0" />
 		</Cursor>
 	</File>
 	<File name="HAL\Inc\stm32f0xx_hal_irda.h" open="0" top="0" tabpos="10" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
@@ -21,9 +26,14 @@
 			<Cursor1 position="29920" topLine="542" />
 		</Cursor>
 	</File>
-	<File name="HAL\Inc\stm32f0xx_hal_pcd.h" open="1" top="0" tabpos="13" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+	<File name="HAL\Inc\stm32f0xx_hal_pcd.h" open="0" top="0" tabpos="13" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
 		<Cursor>
 			<Cursor1 position="12996" topLine="274" />
+		</Cursor>
+	</File>
+	<File name="HAL\Inc\stm32f0xx_hal_pcd_ex.h" open="1" top="0" tabpos="44" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="1716" topLine="29" />
 		</Cursor>
 	</File>
 	<File name="HAL\Src\stm32f0xx_hal_irda.c" open="0" top="0" tabpos="9" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
@@ -31,7 +41,7 @@
 			<Cursor1 position="0" topLine="0" />
 		</Cursor>
 	</File>
-	<File name="HAL\Src\stm32f0xx_hal_pcd.c" open="1" top="0" tabpos="32" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+	<File name="HAL\Src\stm32f0xx_hal_pcd.c" open="0" top="0" tabpos="32" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
 		<Cursor>
 			<Cursor1 position="26883" topLine="973" />
 		</Cursor>
@@ -61,9 +71,9 @@
 			<Cursor1 position="0" topLine="0" />
 		</Cursor>
 	</File>
-	<File name="inc\main.h" open="1" top="1" tabpos="7" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+	<File name="inc\main.h" open="1" top="0" tabpos="7" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
 		<Cursor>
-			<Cursor1 position="252" topLine="0" />
+			<Cursor1 position="787" topLine="0" />
 		</Cursor>
 	</File>
 	<File name="inc\stm32f042x6.h" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
@@ -76,7 +86,7 @@
 			<Cursor1 position="38840" topLine="512" />
 		</Cursor>
 	</File>
-	<File name="LL\Inc\stm32f0xx_ll_bus.h" open="1" top="0" tabpos="36" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+	<File name="LL\Inc\stm32f0xx_ll_bus.h" open="0" top="0" tabpos="36" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
 		<Cursor>
 			<Cursor1 position="11260" topLine="434" />
 		</Cursor>
@@ -86,12 +96,12 @@
 			<Cursor1 position="0" topLine="0" />
 		</Cursor>
 	</File>
-	<File name="LL\Inc\stm32f0xx_ll_dma.h" open="1" top="0" tabpos="28" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+	<File name="LL\Inc\stm32f0xx_ll_dma.h" open="0" top="0" tabpos="28" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
 		<Cursor>
 			<Cursor1 position="68451" topLine="1393" />
 		</Cursor>
 	</File>
-	<File name="LL\Inc\stm32f0xx_ll_system.h" open="1" top="0" tabpos="5" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+	<File name="LL\Inc\stm32f0xx_ll_system.h" open="0" top="0" tabpos="5" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
 		<Cursor>
 			<Cursor1 position="19666" topLine="329" />
 		</Cursor>
@@ -101,7 +111,7 @@
 			<Cursor1 position="0" topLine="0" />
 		</Cursor>
 	</File>
-	<File name="LL\Inc\stm32f0xx_ll_usart.h" open="1" top="0" tabpos="20" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+	<File name="LL\Inc\stm32f0xx_ll_usart.h" open="0" top="0" tabpos="20" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
 		<Cursor>
 			<Cursor1 position="139073" topLine="3381" />
 		</Cursor>
@@ -111,89 +121,89 @@
 			<Cursor1 position="0" topLine="0" />
 		</Cursor>
 	</File>
-	<File name="modbus\modbus.c" open="1" top="0" tabpos="17" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+	<File name="modbus\modbus.c" open="1" top="0" tabpos="12" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
 		<Cursor>
-			<Cursor1 position="15259" topLine="344" />
+			<Cursor1 position="970" topLine="0" />
 		</Cursor>
 	</File>
-	<File name="modbus\modbus.h" open="1" top="0" tabpos="22" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+	<File name="modbus\modbus.h" open="1" top="0" tabpos="16" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
 		<Cursor>
-			<Cursor1 position="1027" topLine="0" />
+			<Cursor1 position="3357" topLine="75" />
 		</Cursor>
 	</File>
-	<File name="modbus\modbus_cb.h" open="1" top="0" tabpos="24" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+	<File name="modbus\modbus_cb.h" open="1" top="0" tabpos="15" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
 		<Cursor>
 			<Cursor1 position="146" topLine="0" />
 		</Cursor>
 	</File>
-	<File name="modbus\modbus_config.h" open="1" top="0" tabpos="1" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+	<File name="modbus\modbus_config.h" open="1" top="0" tabpos="3" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
 		<Cursor>
-			<Cursor1 position="4591" topLine="36" />
+			<Cursor1 position="3037" topLine="29" />
 		</Cursor>
 	</File>
-	<File name="modbus\modbus_hard.c" open="1" top="0" tabpos="3" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+	<File name="modbus\modbus_hard.c" open="1" top="0" tabpos="13" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
 		<Cursor>
-			<Cursor1 position="2368" topLine="41" />
+			<Cursor1 position="10638" topLine="80" />
 		</Cursor>
 	</File>
-	<File name="modbus\modbus_hard.h" open="1" top="0" tabpos="6" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+	<File name="modbus\modbus_hard.h" open="1" top="0" tabpos="20" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
 		<Cursor>
-			<Cursor1 position="697" topLine="0" />
+			<Cursor1 position="469" topLine="0" />
 		</Cursor>
 	</File>
-	<File name="modbus\modbus_reg.c" open="1" top="0" tabpos="21" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+	<File name="modbus\modbus_reg.c" open="1" top="0" tabpos="10" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
 		<Cursor>
-			<Cursor1 position="363" topLine="0" />
+			<Cursor1 position="363" topLine="62" />
 		</Cursor>
 	</File>
-	<File name="modbus\modbus_reg.h" open="1" top="0" tabpos="23" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+	<File name="modbus\modbus_reg.h" open="1" top="0" tabpos="14" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
 		<Cursor>
-			<Cursor1 position="592" topLine="44" />
+			<Cursor1 position="1028" topLine="0" />
 		</Cursor>
 	</File>
-	<File name="src\eeprom_emulation.c" open="1" top="0" tabpos="34" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+	<File name="src\eeprom_emulation.c" open="1" top="0" tabpos="19" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
 		<Cursor>
-			<Cursor1 position="6489" topLine="166" />
+			<Cursor1 position="6489" topLine="164" />
 		</Cursor>
 	</File>
-	<File name="src\eeprom_emulation.h" open="1" top="0" tabpos="35" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+	<File name="src\eeprom_emulation.h" open="0" top="0" tabpos="35" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
 		<Cursor>
 			<Cursor1 position="1141" topLine="0" />
 		</Cursor>
 	</File>
-	<File name="src\io_f042.c" open="1" top="0" tabpos="19" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+	<File name="src\io_f042.c" open="1" top="0" tabpos="8" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
 		<Cursor>
-			<Cursor1 position="7435" topLine="164" />
+			<Cursor1 position="8096" topLine="0" />
 		</Cursor>
 	</File>
-	<File name="src\io_f042.h" open="1" top="0" tabpos="9" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+	<File name="src\io_f042.h" open="1" top="0" tabpos="11" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
 		<Cursor>
-			<Cursor1 position="2804" topLine="42" />
+			<Cursor1 position="2658" topLine="40" />
 		</Cursor>
 	</File>
-	<File name="src\led.c" open="1" top="0" tabpos="11" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+	<File name="src\led.c" open="1" top="0" tabpos="2" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
 		<Cursor>
-			<Cursor1 position="1863" topLine="30" />
+			<Cursor1 position="2009" topLine="0" />
 		</Cursor>
 	</File>
-	<File name="src\led.h" open="1" top="0" tabpos="10" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+	<File name="src\led.h" open="1" top="0" tabpos="9" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
 		<Cursor>
-			<Cursor1 position="840" topLine="0" />
+			<Cursor1 position="523" topLine="0" />
 		</Cursor>
 	</File>
-	<File name="src\log_nel.h" open="1" top="0" tabpos="18" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+	<File name="src\log_nel.h" open="1" top="0" tabpos="5" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
 		<Cursor>
 			<Cursor1 position="274" topLine="0" />
 		</Cursor>
 	</File>
-	<File name="src\main.c" open="1" top="0" tabpos="2" split="0" active="1" splitpos="0" zoom_1="-1" zoom_2="0">
+	<File name="src\main.c" open="1" top="1" tabpos="1" split="0" active="1" splitpos="0" zoom_1="-1" zoom_2="0">
 		<Cursor>
-			<Cursor1 position="11871" topLine="343" />
+			<Cursor1 position="12051" topLine="334" />
 		</Cursor>
 	</File>
-	<File name="src\startup_stm32f042x6.S" open="1" top="0" tabpos="4" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+	<File name="src\startup_stm32f042x6.S" open="1" top="0" tabpos="47" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
 		<Cursor>
-			<Cursor1 position="3930" topLine="104" />
+			<Cursor1 position="3679" topLine="105" />
 		</Cursor>
 	</File>
 	<File name="src\system_stm32f0xx.c" open="0" top="0" tabpos="8" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
@@ -201,54 +211,144 @@
 			<Cursor1 position="1285" topLine="0" />
 		</Cursor>
 	</File>
-	<File name="src\timer_dispatcher.c" open="1" top="0" tabpos="25" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+	<File name="src\timer_dispatcher.c" open="1" top="0" tabpos="18" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
 		<Cursor>
-			<Cursor1 position="3255" topLine="78" />
+			<Cursor1 position="1729" topLine="82" />
 		</Cursor>
 	</File>
-	<File name="src\timer_dispatcher.h" open="1" top="0" tabpos="26" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+	<File name="src\timer_dispatcher.h" open="1" top="0" tabpos="17" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
 		<Cursor>
-			<Cursor1 position="1118" topLine="0" />
+			<Cursor1 position="1316" topLine="0" />
 		</Cursor>
 	</File>
-	<File name="STM32_USB_Device_Library\Class\CDC\Src\usbd_cdc.c" open="1" top="0" tabpos="16" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+	<File name="STM32_USB_Device_Library\Class\CDC\Inc\usbd_cdc.h" open="1" top="0" tabpos="40" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
 		<Cursor>
-			<Cursor1 position="21903" topLine="575" />
+			<Cursor1 position="1298" topLine="24" />
 		</Cursor>
 	</File>
-	<File name="STM32_USB_Device_Library\Core\Inc\usbd_def.h" open="1" top="0" tabpos="15" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+	<File name="STM32_USB_Device_Library\Class\CDC\Src\usbd_cdc.c" open="1" top="0" tabpos="30" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
 		<Cursor>
-			<Cursor1 position="5204" topLine="110" />
+			<Cursor1 position="17395" topLine="449" />
 		</Cursor>
 	</File>
-	<File name="STM32_USB_Device_Library\Core\Src\usbd_core.c" open="1" top="0" tabpos="14" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+	<File name="STM32_USB_Device_Library\Class\MSC\Inc\usbd_msc.h" open="1" top="0" tabpos="22" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
 		<Cursor>
-			<Cursor1 position="6548" topLine="284" />
+			<Cursor1 position="2859" topLine="75" />
 		</Cursor>
 	</File>
-	<File name="stm32f042f6_flash.ld" open="1" top="0" tabpos="8" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+	<File name="STM32_USB_Device_Library\Class\MSC\Inc\usbd_msc_bot.h" open="1" top="0" tabpos="31" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="0" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="STM32_USB_Device_Library\Class\MSC\Src\usbd_msc.c" open="1" top="0" tabpos="21" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="9263" topLine="272" />
+		</Cursor>
+	</File>
+	<File name="STM32_USB_Device_Library\Class\MSC\Src\usbd_msc_bot.c" open="1" top="0" tabpos="33" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="2286" topLine="90" />
+		</Cursor>
+	</File>
+	<File name="STM32_USB_Device_Library\Class\MSC\Src\usbd_msc_scsi.c" open="1" top="0" tabpos="32" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="18219" topLine="653" />
+		</Cursor>
+	</File>
+	<File name="STM32_USB_Device_Library\Core\Inc\usbd_core.h" open="1" top="0" tabpos="43" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="2615" topLine="64" />
+		</Cursor>
+	</File>
+	<File name="STM32_USB_Device_Library\Core\Inc\usbd_def.h" open="0" top="0" tabpos="13" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="4138" topLine="87" />
+		</Cursor>
+	</File>
+	<File name="STM32_USB_Device_Library\Core\Src\usbd_core.c" open="1" top="0" tabpos="37" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="10063" topLine="441" />
+		</Cursor>
+	</File>
+	<File name="STM32_USB_Device_Library\Core\Src\usbd_ctlreq.c" open="1" top="0" tabpos="24" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="12160" topLine="487" />
+		</Cursor>
+	</File>
+	<File name="stm32f042f6_flash.ld" open="1" top="0" tabpos="26" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
 		<Cursor>
 			<Cursor1 position="5575" topLine="25" />
 		</Cursor>
 	</File>
-	<File name="USB_DEVICE\App\usb_device.c" open="1" top="0" tabpos="33" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+	<File name="USB_DEVICE\app.c" open="1" top="0" tabpos="25" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
 		<Cursor>
-			<Cursor1 position="2014" topLine="40" />
+			<Cursor1 position="10292" topLine="153" />
 		</Cursor>
 	</File>
-	<File name="USB_DEVICE\App\usbd_cdc_if.c" open="1" top="0" tabpos="30" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+	<File name="USB_DEVICE\App\usb_device.c" open="1" top="0" tabpos="39" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
 		<Cursor>
-			<Cursor1 position="1330" topLine="0" />
+			<Cursor1 position="1612" topLine="0" />
 		</Cursor>
 	</File>
-	<File name="USB_DEVICE\App\usbd_desc.c" open="1" top="0" tabpos="29" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+	<File name="USB_DEVICE\App\usb_device.h" open="1" top="0" tabpos="28" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
 		<Cursor>
-			<Cursor1 position="0" topLine="39" />
+			<Cursor1 position="1850" topLine="43" />
 		</Cursor>
 	</File>
-	<File name="USB_DEVICE\Target\usbd_conf.c" open="1" top="0" tabpos="12" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+	<File name="USB_DEVICE\App\usbd_cdc_if.c" open="1" top="0" tabpos="34" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
 		<Cursor>
-			<Cursor1 position="6780" topLine="188" />
+			<Cursor1 position="7513" topLine="234" />
+		</Cursor>
+	</File>
+	<File name="USB_DEVICE\App\usbd_cdc_if.h" open="1" top="0" tabpos="42" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="1515" topLine="63" />
+		</Cursor>
+	</File>
+	<File name="USB_DEVICE\App\usbd_desc.c" open="1" top="0" tabpos="23" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="2415" topLine="79" />
+		</Cursor>
+	</File>
+	<File name="USB_DEVICE\App\usbd_desc.h" open="1" top="0" tabpos="27" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="1607" topLine="27" />
+		</Cursor>
+	</File>
+	<File name="USB_DEVICE\App\usbd_storage_if.c" open="1" top="0" tabpos="35" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="5644" topLine="211" />
+		</Cursor>
+	</File>
+	<File name="USB_DEVICE\App\usbd_storage_if.h" open="1" top="0" tabpos="36" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="2217" topLine="3" />
+		</Cursor>
+	</File>
+	<File name="USB_DEVICE\emfat.c" open="1" top="0" tabpos="45" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="17296" topLine="619" />
+		</Cursor>
+	</File>
+	<File name="USB_DEVICE\Target\usbd_conf.c" open="1" top="0" tabpos="4" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="6415" topLine="185" />
+		</Cursor>
+	</File>
+	<File name="USB_DEVICE\Target\usbd_conf.h" open="1" top="0" tabpos="38" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="1716" topLine="58" />
+		</Cursor>
+	</File>
+	<File name="USB_DEVICE\usbd_msc_cdc.c" open="1" top="0" tabpos="29" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="3176" topLine="104" />
+		</Cursor>
+	</File>
+	<File name="USB_DEVICE\usbd_msc_cdc.h" open="1" top="0" tabpos="41" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="729" topLine="0" />
 		</Cursor>
 	</File>
 </EmBitz_layout_file>

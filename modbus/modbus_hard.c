@@ -239,7 +239,6 @@ void mh_usb_recieve(uint8_t *usb_buf, uint16_t len)	//interrupt	function
         memcpy(mb_usb.p_mb_buff, usb_buf, len);
 
         td_set_timer_task(mh_task_modbus_usb, RS485_TIMEOUT_MS);
-
     }
 }
 

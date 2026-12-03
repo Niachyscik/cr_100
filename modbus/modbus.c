@@ -1,4 +1,4 @@
-// version 1_01
+// version 1_02
 #include "modbus.h"
 #include "modbus_config.h"
 #include <stdio.h>

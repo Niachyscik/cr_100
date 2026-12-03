@@ -17,7 +17,7 @@
 //#define MB_USER_ARG2_REG	1//not implement now
 // If not define "MB_REG_END_TO_END" then number register is determined in "a" field from X-macros
 //#define MB_REG_END_TO_END
-//#define MB_TCP_PERMISSION   1 // TCP frame avalible
+//#define MB_TCP_PERMISSION   1 // TCP frame available
 
 #define REG_END_REGISTER                REG_END
 //-----------------------------------------------------------------------
@@ -45,21 +45,21 @@
     X_BUF(6,	REG_TRIG_NOTIFY,        0,	    0,	    0,		0,	    READ_R )\
     X_BUF(7,	REG_TRIG_WORKING,       0,	    0,	    0,		0,	    READ_R )\
     X_BUF(8,	REG_DO_STATUS,          0,	    0,	    0,		0,	    READ_R)\
-    X_BUF(10,	REG_SETPOINT_CUR_1_A,   0,	    100,    0,		1000,   WRITE_R | CB_WR | CB_EEPROM | LIM_UNSIGN)\
-    X_BUF(11,	REG_SETPOINT_CUR_1_B,   0,	    80,     0,		1000,   WRITE_R | CB_WR | CB_EEPROM | LIM_UNSIGN)\
-    X_BUF(12,	REG_SETPOINT_TIME_100MS_1_A, 0,	50,	    0,		6000,   WRITE_R | CB_WR | CB_EEPROM | LIM_UNSIGN)\
-    X_BUF(13,	REG_SETPOINT_TIME_100MS_1_B, 0,	50,	    0,		6000,   WRITE_R | CB_WR | CB_EEPROM | LIM_UNSIGN)\
-    X_BUF(14,	REG_SETPOINT_CUR_2_A,   0,	    100,    0,		1000,   WRITE_R | CB_WR | CB_EEPROM | LIM_UNSIGN)\
-    X_BUF(15,	REG_SETPOINT_CUR_2_B,   0,	    80,     0,		1000,   WRITE_R | CB_WR | CB_EEPROM | LIM_UNSIGN)\
-    X_BUF(16,	REG_SETPOINT_TIME_100MS_2_A, 0, 50,	    0,		6000,   WRITE_R | CB_WR | CB_EEPROM | LIM_UNSIGN)\
-    X_BUF(17,	REG_SETPOINT_TIME_100MS_2_B, 0,	50,	    0,		6000,   WRITE_R | CB_WR | CB_EEPROM | LIM_UNSIGN)\
+    X_BUF(10,	REG_SETPOINT_CUR_1_A,   0,	    60,     0,		1000,   WRITE_R | CB_WR | CB_EEPROM | LIM_UNSIGN)\
+    X_BUF(11,	REG_SETPOINT_CUR_1_B,   0,	    50,     0,		1000,   WRITE_R | CB_WR | CB_EEPROM | LIM_UNSIGN)\
+    X_BUF(12,	REG_SETPOINT_TIME_100MS_1_A, 0,	0,	    0,		600,    WRITE_R | CB_WR | CB_EEPROM | LIM_UNSIGN)\
+    X_BUF(13,	REG_SETPOINT_TIME_100MS_1_B, 0,	10,	    0,		600,    WRITE_R | CB_WR | CB_EEPROM | LIM_UNSIGN)\
+    X_BUF(14,	REG_SETPOINT_CUR_2_A,   0,	    60,     0,		1000,   WRITE_R | CB_WR | CB_EEPROM | LIM_UNSIGN)\
+    X_BUF(15,	REG_SETPOINT_CUR_2_B,   0,	    50,     0,		1000,   WRITE_R | CB_WR | CB_EEPROM | LIM_UNSIGN)\
+    X_BUF(16,	REG_SETPOINT_TIME_100MS_2_A, 0, 0,	    0,		600,    WRITE_R | CB_WR | CB_EEPROM | LIM_UNSIGN)\
+    X_BUF(17,	REG_SETPOINT_TIME_100MS_2_B, 0,	10,	    0,		600,    WRITE_R | CB_WR | CB_EEPROM | LIM_UNSIGN)\
     X_BUF(19,	REG_TRIG_NOTIFY_RESET,  &trig_reset_cb,\
                                                 0,	    0,		0,	    WRITE_R | CB_WR | CB_USER )\
-    X_BUF(21,	REG_DO_1_MODE,          0,	    DO_MODE_ALARM,\
-                                                        0,	    DO_MODE_NOTIFY_READY,\
+    X_BUF(21,	REG_DO_1_MODE,          0,	    DO_MODE_ON,\
+                                                        0,	    DO_MODE_ON,\
                                                                         WRITE_R | CB_WR | CB_EEPROM | LIM_UNSIGN)\
     X_BUF(22,	REG_DO_2_MODE,          0,	    DO_MODE_ALARM,\
-                                                        0,	    DO_MODE_NOTIFY_READY,\
+                                                        0,	    DO_MODE_ON,\
                                                                         WRITE_R | CB_WR | CB_EEPROM | LIM_UNSIGN)\
     X_BUF(24,	REG_DO_ON,              0,	    0,	    0,		0,	    WRITE_R )\
     X_BUF(25,	REG_DO_OFF,             0,	    0,	    0,		0,	    WRITE_R )\

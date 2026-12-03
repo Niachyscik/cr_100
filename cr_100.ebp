@@ -411,6 +411,22 @@
 		<Unit filename="STM32_USB_Device_Library\Class\CDC\Src\usbd_cdc.c">
 			<Option compilerVar="CC" />
 		</Unit>
+		<Unit filename="STM32_USB_Device_Library\Class\MSC\Inc\usbd_msc.h" />
+		<Unit filename="STM32_USB_Device_Library\Class\MSC\Inc\usbd_msc_bot.h" />
+		<Unit filename="STM32_USB_Device_Library\Class\MSC\Inc\usbd_msc_data.h" />
+		<Unit filename="STM32_USB_Device_Library\Class\MSC\Inc\usbd_msc_scsi.h" />
+		<Unit filename="STM32_USB_Device_Library\Class\MSC\Src\usbd_msc.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="STM32_USB_Device_Library\Class\MSC\Src\usbd_msc_bot.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="STM32_USB_Device_Library\Class\MSC\Src\usbd_msc_data.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="STM32_USB_Device_Library\Class\MSC\Src\usbd_msc_scsi.c">
+			<Option compilerVar="CC" />
+		</Unit>
 		<Unit filename="STM32_USB_Device_Library\Core\Inc\usbd_core.h" />
 		<Unit filename="STM32_USB_Device_Library\Core\Inc\usbd_ctlreq.h" />
 		<Unit filename="STM32_USB_Device_Library\Core\Inc\usbd_def.h" />
@@ -426,6 +442,9 @@
 		</Unit>
 		<Unit filename="stm32f042f6_flash.ld" />
 		<Unit filename="STM32F042x.svd" />
+		<Unit filename="USB_DEVICE\app.c">
+			<Option compilerVar="CC" />
+		</Unit>
 		<Unit filename="USB_DEVICE\App\usb_device.c">
 			<Option compilerVar="CC" />
 		</Unit>
@@ -438,10 +457,22 @@
 			<Option compilerVar="CC" />
 		</Unit>
 		<Unit filename="USB_DEVICE\App\usbd_desc.h" />
+		<Unit filename="USB_DEVICE\App\usbd_storage_if.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="USB_DEVICE\App\usbd_storage_if.h" />
+		<Unit filename="USB_DEVICE\emfat.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="USB_DEVICE\emfat.h" />
 		<Unit filename="USB_DEVICE\Target\usbd_conf.c">
 			<Option compilerVar="CC" />
 		</Unit>
 		<Unit filename="USB_DEVICE\Target\usbd_conf.h" />
+		<Unit filename="USB_DEVICE\usbd_msc_cdc.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="USB_DEVICE\usbd_msc_cdc.h" />
 		<Extensions>
 			<code_completion />
 			<debugger>

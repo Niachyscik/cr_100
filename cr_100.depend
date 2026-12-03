@@ -501,7 +501,7 @@
 1789639087 d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\ll\inc\stm32f0xx_ll_system.h
 	"stm32f0xx.h"
 
-1791296546 source:d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\src\main.c
+1796120212 source:d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\src\main.c
 	"main.h"
 	"io_f042.h"
 	"timer_dispatcher.h"
@@ -511,9 +511,10 @@
 	"modbus_cb.h"
 	"led.h"
 	"usb_device.h"
+	"emfat.h"
 	"log_nel.h"
 
-1791362571 d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\inc\main.h
+1795169147 d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\inc\main.h
 	"stm32f0xx_hal.h"
 	"stm32f0xx_ll_conf.h"
 
@@ -569,7 +570,7 @@
 	<stdio.h>
 	<stdint.h>
 
-1790864111 source:d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\src\io_f042.c
+1793282358 source:d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\src\io_f042.c
 	"io_f042.h"
 	"stm32f0xx.h"
 	"stm32f0xx_ll_system.h"
@@ -595,7 +596,7 @@
 	<stdio.h>
 	<stdbool.h>
 
-1753091914 source:d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\modbus\modbus.c
+1794822395 source:d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\modbus\modbus.c
 	"modbus.h"
 	"modbus_config.h"
 	<stdio.h>
@@ -606,7 +607,7 @@
 	<stdbool.h>
 	"modbus_config.h"
 
-1791362514 d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\modbus\modbus_config.h
+1796045935 d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\modbus\modbus_config.h
 	<stdint.h>
 	"main.h"
 	"modbus_cb.h"
@@ -623,7 +624,7 @@
 	"modbus_reg.h"
 	"modbus.h"
 
-1790685430 source:d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\modbus\modbus_hard.c
+1793353536 source:d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\modbus\modbus_hard.c
 	<stdbool.h>
 	"inttypes.h"
 	<stdio.h>
@@ -651,21 +652,21 @@
 1680139096 d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\src\eeprom_emulation.h
 	<stdint.h>
 
-1773127137 source:d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\stm32_usb_device_library\class\cdc\src\usbd_cdc.c
+1792151198 source:d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\stm32_usb_device_library\class\cdc\src\usbd_cdc.c
 	"usbd_cdc.h"
 	"usbd_ctlreq.h"
 
-1773127137 d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\stm32_usb_device_library\class\cdc\inc\usbd_cdc.h
+1792059067 d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\stm32_usb_device_library\class\cdc\inc\usbd_cdc.h
 	"usbd_ioreq.h"
 
 1773127137 d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\stm32_usb_device_library\core\inc\usbd_ioreq.h
 	"usbd_def.h"
 	"usbd_core.h"
 
-1773127137 d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\stm32_usb_device_library\core\inc\usbd_def.h
+1792076444 d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\stm32_usb_device_library\core\inc\usbd_def.h
 	"usbd_conf.h"
 
-1773127142 d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\usb_device\target\usbd_conf.h
+1792075243 d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\usb_device\target\usbd_conf.h
 	<stdio.h>
 	<stdlib.h>
 	<string.h>
@@ -673,7 +674,7 @@
 	"stm32f0xx.h"
 	"stm32f0xx_hal.h"
 
-1773127137 d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\stm32_usb_device_library\core\inc\usbd_core.h
+1792058637 d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\stm32_usb_device_library\core\inc\usbd_core.h
 	"usbd_conf.h"
 	"usbd_def.h"
 	"usbd_ioreq.h"
@@ -682,44 +683,46 @@
 1773127137 d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\stm32_usb_device_library\core\inc\usbd_ctlreq.h
 	"usbd_def.h"
 
-1773127137 source:d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\stm32_usb_device_library\core\src\usbd_core.c
+1792058695 source:d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\stm32_usb_device_library\core\src\usbd_core.c
 	"usbd_core.h"
 
-1773127137 source:d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\stm32_usb_device_library\core\src\usbd_ctlreq.c
+1792072757 source:d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\stm32_usb_device_library\core\src\usbd_ctlreq.c
 	"usbd_ctlreq.h"
 	"usbd_ioreq.h"
 
 1773127137 source:d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\stm32_usb_device_library\core\src\usbd_ioreq.c
 	"usbd_ioreq.h"
 
-1773127141 source:d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\usb_device\app\usb_device.c
+1792057908 source:d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\usb_device\app\usb_device.c
 	"usb_device.h"
 	"usbd_core.h"
 	"usbd_desc.h"
 	"usbd_cdc.h"
 	"usbd_cdc_if.h"
+	"usbd_msc_cdc.h"
+	"usbd_storage_if.h"
 
 1773127141 d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\usb_device\app\usb_device.h
 	"stm32f0xx.h"
 	"stm32f0xx_hal.h"
 	"usbd_def.h"
 
-1773127142 d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\usb_device\app\usbd_desc.h
+1792148349 d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\usb_device\app\usbd_desc.h
 	"usbd_def.h"
 
-1773127142 d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\usb_device\app\usbd_cdc_if.h
+1792070875 d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\usb_device\app\usbd_cdc_if.h
 	"usbd_cdc.h"
 
-1790087221 source:d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\usb_device\app\usbd_cdc_if.c
+1792137974 source:d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\usb_device\app\usbd_cdc_if.c
 	"usbd_cdc_if.h"
 	"modbus_hard.h"
 
-1790674815 source:d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\usb_device\app\usbd_desc.c
+1792151340 source:d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\usb_device\app\usbd_desc.c
 	"usbd_core.h"
 	"usbd_desc.h"
 	"usbd_conf.h"
 
-1790606377 source:d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\usb_device\target\usbd_conf.c
+1792075008 source:d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\usb_device\target\usbd_conf.c
 	"stm32f0xx.h"
 	"stm32f0xx_hal.h"
 	"usbd_def.h"
@@ -727,7 +730,7 @@
 	"usbd_cdc.h"
 	"led.h"
 
-1790778812 source:d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\src\led.c
+1796110327 source:d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\src\led.c
 	"led.h"
 
 1790669254 d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\src\led.h
@@ -735,4 +738,67 @@
 	<stdbool.h>
 	"timer_dispatcher.h"
 	"io_f042.h"
+
+1678699684 d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\usb_device\emfat.h
+	<stddef.h>
+	<stdint.h>
+	<string.h>
+	<stdbool.h>
+
+1792151228 source:d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\stm32_usb_device_library\class\msc\src\usbd_msc.c
+	"usbd_msc.h"
+
+1792059220 d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\stm32_usb_device_library\class\msc\inc\usbd_msc.h
+	"usbd_msc_bot.h"
+	"usbd_msc_scsi.h"
+	"usbd_ioreq.h"
+
+1773127137 d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\stm32_usb_device_library\class\msc\inc\usbd_msc_bot.h
+	"usbd_core.h"
+
+1773127137 d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\stm32_usb_device_library\class\msc\inc\usbd_msc_scsi.h
+	"usbd_def.h"
+
+1792076444 source:d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\stm32_usb_device_library\class\msc\src\usbd_msc_bot.c
+	"usbd_msc_bot.h"
+	"usbd_msc.h"
+	"usbd_msc_scsi.h"
+	"usbd_ioreq.h"
+
+1773127137 source:d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\stm32_usb_device_library\class\msc\src\usbd_msc_data.c
+	"usbd_msc_data.h"
+
+1773127137 d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\stm32_usb_device_library\class\msc\inc\usbd_msc_data.h
+	"usbd_conf.h"
+
+1792076444 source:d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\stm32_usb_device_library\class\msc\src\usbd_msc_scsi.c
+	"usbd_msc_bot.h"
+	"usbd_msc_scsi.h"
+	"usbd_msc.h"
+	"usbd_msc_data.h"
+
+1678699684 d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\usb_device\usbd_msc_cdc.h
+	"usbd_ioreq.h"
+
+1792052713 d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\usb_device\app\usbd_storage_if.h
+	"usbd_msc.h"
+
+1792137974 source:d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\usb_device\app\usbd_storage_if.c
+	"usbd_storage_if.h"
+	"emfat.h"
+
+1678699684 source:d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\usb_device\emfat.c
+	"emfat.h"
+
+1793263514 source:d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\usb_device\app.c
+	"main.h"
+	"emfat.h"
+	"stdlib.h"
+
+1792148138 source:d:\dropbox\gg\smtn\code\cr_100\embitz\cr_100\usb_device\usbd_msc_cdc.c
+	"usbd_msc_cdc.h"
+	"usbd_desc.h"
+	"usbd_ctlreq.h"
+	"usbd_cdc.h"
+	"usbd_msc.h"
 
